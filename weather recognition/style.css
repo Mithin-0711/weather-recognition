@@ -1,0 +1,72 @@
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(to bottom, #e0ecf8, #ffffff);
+  min-height: 100vh;
+}
+
+
+.weatherForm {
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.weatherForm input {
+  font-size: 16px;
+  padding: 8px 12px;
+  border: 2px solid hsl(0, 0%, 60%);
+  border-radius: 6px;
+  min-width: 280px;
+  outline: none;
+}
+
+.weatherForm button {
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: hsl(210, 50%, 50%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.weatherForm button:hover {
+  background-color: hsl(210, 50%, 40%);
+}
+
+
+.card {
+  background: linear-gradient(360deg, hsl(39, 80%, 50%), hsl(39, 100%, 30%));
+  color: white;
+  padding: 40px 30px;
+  min-width: 300px;
+  max-width: 400px;
+  border-radius: 12px;
+  margin-top: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+
+.card p {
+  font-size: 1.4rem;
+  margin: 10px 0;
+}
+
+
+.weatherEmoji {
+  font-size: 7rem;
+  margin-bottom: 10px;
+}
